@@ -1,0 +1,168 @@
+/**
+ * Design Tokens - Neutral-First Model
+ * UI_COLOR_LOCALE_REDESIGN_PROPOSAL.md準拠
+ * 
+ * コンセプト:
+ * - カラー使用箇所を制限（主要CTA・選択中強調・進行トリガーのみ）
+ * - アイコンの色分け禁止（形・ラベルで表現）
+ * - エラー濃赤背景禁止（読み疲れ防止）
+ */
+
+:root {
+  /* ===== Neutral Scale (灰階) ===== */
+  --color-n00: #FFFFFF;    /* 基本面 */
+  --color-n01: #FAFAFB;    /* サブ背景（セクション/キャンバス） */
+  --color-n02: #F3F4F6;    /* カード外側/ドラッグ対象境界 */
+  --color-n03: #E5E7EB;    /* 枠線（静的） */
+  --color-n04: #D1D5DB;    /* 枠線（強調/ホバー） */
+  --color-n05: #9CA3AF;    /* 非活性テキスト */
+  --color-n06: #6B7280;    /* 補助テキスト */
+  --color-n07: #374151;    /* 本文 */
+  --color-n08: #1F2937;    /* 見出し */
+
+  /* ===== Accent (ブランド主軸は1色+濃淡) ===== */
+  --color-a50: #EFF6FF;
+  --color-a100: #DBEAFE;
+  --color-a200: #BFDBFE;
+  --color-a400: #60A5FA;
+  --color-a600: #2563EB;   /* Primary */
+  --color-a700: #1D4ED8;   /* Hover */
+  --color-a900: #0B3C91;   /* Active/Focus Ring内側 */
+
+  /* ===== Semantic (警告/成功/危険は控えめ彩度) ===== */
+  --color-success: #047857;
+  --color-success-surface: #ECFDF5;
+  --color-success-border: #A7F3D0;
+  
+  --color-warning: #B45309;
+  --color-warning-surface: #FEF7ED;
+  --color-warning-border: #FCD9A6;
+  
+  --color-error: #B91C1C;
+  --color-error-surface: #FEF2F2;
+  --color-error-border: #FECACA;
+  
+  --color-info: #0369A1;
+  --color-info-surface: #EFF6FF;
+  --color-info-border: #BAE6FD;
+
+  /* ===== Interaction (Focus / Outline) ===== */
+  --focus-ring-outer: #2563EB33;  /* 20%透明 */
+  --focus-ring-inner: #FFFFFF;    /* 背景差分確保 */
+
+  /* ===== Radius ===== */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* ===== Spacing ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* ===== Elevation (影は最小) ===== */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md: 0 2px 4px rgba(0,0,0,0.08);
+
+  /* ===== Typography Scale（個別プロパティ） ===== */
+  /* Page Title (1画面1個) */
+  --text-page-title-size: 20px;
+  --text-page-title-height: 28px;
+  --text-page-title-weight: 600;
+  
+  /* Section Title */
+  --text-section-title-size: 16px;
+  --text-section-title-height: 24px;
+  --text-section-title-weight: 600;
+  
+  /* Sub Title / Meta */
+  --text-sub-title-size: 14px;
+  --text-sub-title-height: 20px;
+  --text-sub-title-weight: 500;
+  
+  /* Body（既定本文） */
+  --text-body-size: 14px;
+  --text-body-height: 22px;
+  --text-body-weight: 400;
+  
+  /* Caption（補足/説明） */
+  --text-caption-size: 12px;
+  --text-caption-height: 16px;
+  --text-caption-weight: 400;
+  
+  /* Mono Code */
+  --text-mono-size: 12px;
+  --text-mono-height: 18px;
+  --text-mono-weight: 400;
+
+  /* ===== Interactive Element Dimensions ===== */
+  --button-height-primary: 40px;
+  --button-height-secondary: 32px;
+  --button-padding-x: 12px;
+  --button-padding-x-ghost: 8px;
+  --icon-size: 16px;
+  --icon-margin: 8px;
+  --field-height: 40px;
+  --field-padding-x: 12px;
+  --card-padding-y: 16px;
+  --card-padding-x: 20px;
+  --stack-spacing: 8px;
+  
+  /* ===== Vertical Rhythm (48/24/12px 3層階段) ===== */
+  --spacing-section: 48px;    /* セクション間（バナー/見出し/リスト/Empty CTA） */
+  --spacing-group: 24px;      /* 要素群間 */
+  --spacing-content: 12px;    /* 見出し→本文 */
+}
+
+/* ===== shadcn/ui セマンティック変数マッピング ===== */
+:root {
+  /* Primary colors (Accent A600ベース) */
+  --primary: var(--color-a600);
+  --primary-foreground: var(--color-n00);
+  
+  /* Secondary colors (Neutral N02ベース) */
+  --secondary: var(--color-n02);
+  --secondary-foreground: var(--color-n08);
+  
+  /* Muted colors (Neutral N02/N06ベース) */
+  --muted: var(--color-n02);
+  --muted-foreground: var(--color-n06);
+  
+  /* Border colors (Neutral N03/N04ベース) */
+  --border: var(--color-n03);
+  --border-hover: var(--color-n04);
+  
+  /* Background colors (Neutral N00/N01ベース) */
+  --background: var(--color-n00);
+  --background-alt: var(--color-n01);
+  
+  /* Text colors (Neutral N07/N06/N08ベース) */
+  --foreground: var(--color-n07);
+  --foreground-muted: var(--color-n06);
+  --foreground-heading: var(--color-n08);
+  
+  /* Card colors */
+  --card: var(--color-n00);
+  --card-foreground: var(--color-n07);
+  
+  /* Popover colors */
+  --popover: var(--color-n00);
+  --popover-foreground: var(--color-n07);
+  
+  /* Accent colors */
+  --accent: var(--color-n02);
+  --accent-foreground: var(--color-n08);
+  
+  /* Destructive colors (Error系ベース) */
+  --destructive: var(--color-error);
+  --destructive-foreground: var(--color-n00);
+  
+  /* Input colors */
+  --input: var(--color-n03);
+  
+  /* Ring colors (Focus系ベース) */
+  --ring: var(--focus-ring-outer);
+}

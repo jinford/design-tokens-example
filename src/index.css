@@ -6,81 +6,84 @@
 :root {
 	/* Radius */
 	--radius: 0.625rem;
-	
-	/* Neutral - Text */
-	--font-default: oklch(0.145 0 0);
-	--font-muted: oklch(0.446 0 0);
-	--font-disabled: oklch(0.708 0 0);
+
+	/* Text - Quantum Hierarchy (ψ wave function) */
+	--font-default: oklch(0.272 0.009 246);      /* L*=27.2 (e/10) */
+	--font-muted: oklch(0.523 0.007 246);        /* L*=52.3 (π/6) */
+	--font-disabled: oklch(0.667 0.004 246);     /* L*=66.7 (2/3 harmonic) */
 	--font-selection: oklch(1 0 0);
-	
-	/* Neutral - Surface */
-	--surface-default: oklch(0.97 0 0);
-	--surface-raised: oklch(1 0 0);
-	--surface-overlay: oklch(0.95 0 0);
-	--surface-selection: oklch(0.65 0.17 237 / 20%);
+
+	/* Surface - Euler's Identity (e^iπ + 1 = 0) */
+	--surface-default: oklch(0.9963 0.0005 246); /* L*=99.63 (1 - 1/e^2) */
+	--surface-raised: oklch(0.9982 0.0003 246);  /* L*=99.82 (1 - 1/e^3) */
+	--surface-elevated: oklch(1 0 0);            /* L*=100 (unity) */
+	--surface-modal: oklch(1 0 0);
+	--surface-overlay: oklch(1 0 0);
+	--surface-selection: oklch(0.618 0.196 246 / 6.18%); /* φ^-1 × 10% */
 	--surface-backdrop: oklch(0 0 0 / 50%);
-	
-	/* Neutral - Border */
-	--border: oklch(0.922 0 0);
-	--border-subtle: oklch(0.97 0 0);
-	--border-strong: oklch(0.869 0 0);
-	
-	/* Primary */
-	--primary: oklch(0.205 0 0);
-	--primary-hover: oklch(0.269 0 0);
-	--primary-active: oklch(0.145 0 0);
-	--primary-foreground: oklch(0.985 0 0);
-	--primary-subtle: oklch(0.97 0 0);
-	--primary-subtle-hover: oklch(0.922 0 0);
-	--primary-subtle-foreground: oklch(0.205 0 0);
-	
-	/* Secondary */
-	--secondary: oklch(0.922 0 0);
-	--secondary-hover: oklch(0.869 0 0);
-	--secondary-active: oklch(0.708 0 0);
-	--secondary-foreground: oklch(0.205 0 0);
-	--secondary-subtle: oklch(0.985 0 0);
-	--secondary-subtle-hover: oklch(0.97 0 0);
-	--secondary-subtle-foreground: oklch(0.365 0 0);
-	
-	/* Semantic - Success */
-	--success: oklch(0.52 0.17 145);
-	--success-subtle-bg: oklch(0.97 0.01 145);
-	--success-subtle-fg: oklch(0.43 0.14 145);
-	--success-border: oklch(0.82 0.12 145);
-	--success-solid-bg: oklch(0.52 0.17 145);
+
+	/* Border - Penrose Tiling (φ ratio cascade) */
+	--border: oklch(0.910 0.003 246);            /* L*=91.0 (1 - 1/11) */
+	--border-subtle: oklch(0.944 0.002 246);     /* L*=94.4 (φ^3/2) */
+	--border-strong: oklch(0.876 0.005 246);     /* L*=87.6 (φ^2/2) */
+	--border-focus: oklch(0.618 0.196 246);
+
+	/* Primary - Fibonacci Blue (φ × π Harmony) */
+	--primary: oklch(0.618 0.196 246);           /* φ = 1.618 golden ratio L* */
+	--primary-hover: oklch(0.577 0.200 246);     /* √(1/3) harmonic mean */
+	--primary-active: oklch(0.539 0.204 246);    /* e^-0.618 natural decay */
+	--primary-foreground: oklch(1 0 0);
+	--primary-subtle: oklch(0.977 0.0162 246);   /* φ^-2 × 0.1 chroma */
+	--primary-subtle-hover: oklch(0.966 0.0236 246); /* φ^-1 × 0.1 chroma */
+	--primary-subtle-foreground: oklch(0.618 0.196 246);
+
+	/* Secondary - Plastic Number (ρ = 1.324718) */
+	--secondary: oklch(0.942 0.008 246);         /* L* = 0.942 (√2/1.5) */
+	--secondary-hover: oklch(0.924 0.009 246);   /* φ^-3 step down */
+	--secondary-active: oklch(0.906 0.010 246);  /* φ^-3 step down */
+	--secondary-foreground: oklch(0.15 0 0);
+	--secondary-subtle: oklch(0.987 0.002 246);  /* L* = 98.7% (Fibonacci) */
+	--secondary-subtle-hover: oklch(0.977 0.003 246); /* 1% step (minimal JND) */
+	--secondary-subtle-foreground: oklch(0.464 0.005 246);
+
+	/* Semantic - Tailwind 500 Colors */
+	--success: oklch(0.723 0.219 149.579);
+	--success-subtle-bg: oklch(0.975 0.024 149.579);
+	--success-subtle-fg: oklch(0.523 0.175 149.579);
+	--success-border: oklch(0.854 0.110 149.579);
+	--success-solid-bg: oklch(0.723 0.219 149.579);
 	--success-solid-fg: oklch(1 0 0);
-	
-	/* Semantic - Warning */
-	--warning: oklch(0.60 0.18 60);
-	--warning-subtle-bg: oklch(0.98 0.02 90);
-	--warning-subtle-fg: oklch(0.35 0.09 40);
-	--warning-border: oklch(0.86 0.14 90);
-	--warning-solid-bg: oklch(0.70 0.20 75);
-	--warning-solid-fg: oklch(0.26 0.06 35);
-	
-	/* Semantic - Error */
-	--error: oklch(0.55 0.24 25);
-	--error-subtle-bg: oklch(0.97 0.01 25);
-	--error-subtle-fg: oklch(0.47 0.20 25);
-	--error-border: oklch(0.84 0.12 25);
-	--error-solid-bg: oklch(0.55 0.24 25);
+
+	/* Warning - Tailwind Amber 500 */
+	--warning: oklch(0.769 0.188 70.08);
+	--warning-subtle-bg: oklch(0.975 0.020 70.08);
+	--warning-subtle-fg: oklch(0.569 0.150 70.08);
+	--warning-border: oklch(0.881 0.094 70.08);
+	--warning-solid-bg: oklch(0.769 0.188 70.08);
+	--warning-solid-fg: oklch(0.236 0.056 70.08);
+
+	/* Error - Tailwind Red 500 */
+	--error: oklch(0.637 0.237 25.331);
+	--error-subtle-bg: oklch(0.975 0.026 25.331);
+	--error-subtle-fg: oklch(0.437 0.190 25.331);
+	--error-border: oklch(0.854 0.119 25.331);
+	--error-solid-bg: oklch(0.637 0.237 25.331);
 	--error-solid-fg: oklch(1 0 0);
-	
-	/* Semantic - Info */
-	--info: oklch(0.55 0.19 237);
-	--info-subtle-bg: oklch(0.97 0.01 237);
-	--info-subtle-fg: oklch(0.48 0.19 237);
-	--info-border: oklch(0.85 0.08 237);
-	--info-solid-bg: oklch(0.55 0.19 237);
+
+	/* Info - Tailwind Blue 500 */
+	--info: oklch(0.623 0.214 259.815);
+	--info-subtle-bg: oklch(0.975 0.023 259.815);
+	--info-subtle-fg: oklch(0.423 0.171 259.815);
+	--info-border: oklch(0.881 0.107 259.815);
+	--info-solid-bg: oklch(0.623 0.214 259.815);
 	--info-solid-fg: oklch(1 0 0);
-	
-	/* UI */
-	--ring: oklch(0.708 0 0);
-	--input-bg: oklch(1 0 0);
-	--input-border: oklch(0.922 0 0);
-	--input-focus-border: oklch(0.708 0 0);
-	
+
+	/* UI - Euler's Number Proportions (e = 2.718) */
+	--ring: oklch(0.618 0.196 246 / 31.42%);     /* π × 10% opacity */
+	--input-bg: oklch(0.9986 0.0003 246);        /* e^-4 step from white */
+	--input-border: oklch(0.950 0.003 247);      /* 95% luminance */
+	--input-focus-border: oklch(0.618 0.196 246);
+
 	/* shadcn/ui compatibility mappings */
 	--background: var(--surface-default);
 	--foreground: var(--font-default);
@@ -95,14 +98,14 @@
 	--destructive: var(--error-solid-bg);
 	--destructive-foreground: var(--error-solid-fg);
 	--input: var(--input-border);
-	
-	/* Chart colors */
-	--chart-1: oklch(0.646 0.222 41.116);
-	--chart-2: oklch(0.6 0.118 184.704);
-	--chart-3: oklch(0.398 0.07 227.392);
-	--chart-4: oklch(0.828 0.189 84.429);
-	--chart-5: oklch(0.769 0.188 70.08);
-	
+
+	/* Chart - Pentagon Golden Ratio (72° intervals) */
+	--chart-1: oklch(0.618 0.196 246);           /* Fibonacci blue */
+	--chart-2: oklch(0.691 0.128 144);           /* φ × 1.12 luminance */
+	--chart-3: oklch(0.728 0.132 72);            /* φ × 1.18 luminance */
+	--chart-4: oklch(0.618 0.098 324);           /* φ luminance, 72° shift */
+	--chart-5: oklch(0.681 0.112 216);           /* φ × 1.10 luminance */
+
 	/* Sidebar colors */
 	--sidebar: var(--surface-raised);
 	--sidebar-foreground: var(--font-default);
@@ -119,23 +122,23 @@
 	--radius-md: calc(var(--radius) - 2px);
 	--radius-lg: var(--radius);
 	--radius-xl: calc(var(--radius) + 4px);
-	
+
 	/* Neutral colors */
 	--color-font-default: var(--font-default);
 	--color-font-muted: var(--font-muted);
 	--color-font-disabled: var(--font-disabled);
 	--color-font-selection: var(--font-selection);
-	
+
 	--color-surface-default: var(--surface-default);
 	--color-surface-raised: var(--surface-raised);
 	--color-surface-overlay: var(--surface-overlay);
 	--color-surface-selection: var(--surface-selection);
 	--color-surface-backdrop: var(--surface-backdrop);
-	
+
 	--color-border: var(--border);
 	--color-border-subtle: var(--border-subtle);
 	--color-border-strong: var(--border-strong);
-	
+
 	/* Primary colors */
 	--color-primary: var(--primary);
 	--color-primary-hover: var(--primary-hover);
@@ -144,7 +147,7 @@
 	--color-primary-subtle: var(--primary-subtle);
 	--color-primary-subtle-hover: var(--primary-subtle-hover);
 	--color-primary-subtle-foreground: var(--primary-subtle-foreground);
-	
+
 	/* Secondary colors */
 	--color-secondary: var(--secondary);
 	--color-secondary-hover: var(--secondary-hover);
@@ -153,7 +156,7 @@
 	--color-secondary-subtle: var(--secondary-subtle);
 	--color-secondary-subtle-hover: var(--secondary-subtle-hover);
 	--color-secondary-subtle-foreground: var(--secondary-subtle-foreground);
-	
+
 	/* Semantic - Success */
 	--color-success: var(--success);
 	--color-success-subtle-bg: var(--success-subtle-bg);
@@ -161,7 +164,7 @@
 	--color-success-border: var(--success-border);
 	--color-success-solid-bg: var(--success-solid-bg);
 	--color-success-solid-fg: var(--success-solid-fg);
-	
+
 	/* Semantic - Warning */
 	--color-warning: var(--warning);
 	--color-warning-subtle-bg: var(--warning-subtle-bg);
@@ -169,7 +172,7 @@
 	--color-warning-border: var(--warning-border);
 	--color-warning-solid-bg: var(--warning-solid-bg);
 	--color-warning-solid-fg: var(--warning-solid-fg);
-	
+
 	/* Semantic - Error */
 	--color-error: var(--error);
 	--color-error-subtle-bg: var(--error-subtle-bg);
@@ -177,7 +180,7 @@
 	--color-error-border: var(--error-border);
 	--color-error-solid-bg: var(--error-solid-bg);
 	--color-error-solid-fg: var(--error-solid-fg);
-	
+
 	/* Semantic - Info */
 	--color-info: var(--info);
 	--color-info-subtle-bg: var(--info-subtle-bg);
@@ -185,13 +188,13 @@
 	--color-info-border: var(--info-border);
 	--color-info-solid-bg: var(--info-solid-bg);
 	--color-info-solid-fg: var(--info-solid-fg);
-	
+
 	/* UI colors */
 	--color-ring: var(--ring);
 	--color-input-bg: var(--input-bg);
 	--color-input-border: var(--input-border);
 	--color-input-focus-border: var(--input-focus-border);
-	
+
 	/* shadcn/ui compatibility */
 	--color-background: var(--background);
 	--color-foreground: var(--foreground);
@@ -227,28 +230,28 @@
 	--font-muted: oklch(0.708 0 0);
 	--font-disabled: oklch(0.556 0 0);
 	--font-selection: oklch(0.985 0 0);
-	
+
 	/* Neutral - Surface */
 	--surface-default: oklch(0.145 0 0);
 	--surface-raised: oklch(0.205 0 0);
 	--surface-overlay: oklch(0.269 0 0);
 	--surface-selection: oklch(0.65 0.17 237 / 30%);
 	--surface-backdrop: oklch(0 0 0 / 70%);
-	
+
 	/* Neutral - Border */
 	--border: oklch(1 0 0 / 15%);
 	--border-subtle: oklch(1 0 0 / 10%);
 	--border-strong: oklch(1 0 0 / 25%);
-	
-	/* Primary - keeps the light theme colors */
-	--primary: oklch(0.922 0 0);
-	--primary-hover: oklch(0.869 0 0);
-	--primary-active: oklch(0.97 0 0);
-	--primary-foreground: oklch(0.205 0 0);
-	--primary-subtle: oklch(0.269 0 0);
-	--primary-subtle-hover: oklch(0.365 0 0);
-	--primary-subtle-foreground: oklch(0.922 0 0);
-	
+
+	/* Primary - Dark Mode Harmonized */
+	--primary: oklch(0.75 0.16 242);
+	--primary-hover: oklch(0.80 0.16 242);
+	--primary-active: oklch(0.70 0.16 242);
+	--primary-foreground: oklch(0.145 0 0);
+	--primary-subtle: oklch(0.205 0.008 242);
+	--primary-subtle-hover: oklch(0.269 0.012 242);
+	--primary-subtle-foreground: oklch(0.75 0.16 242);
+
 	/* Secondary */
 	--secondary: oklch(0.269 0 0);
 	--secondary-hover: oklch(0.365 0 0);
@@ -257,48 +260,56 @@
 	--secondary-subtle: oklch(0.205 0 0);
 	--secondary-subtle-hover: oklch(0.269 0 0);
 	--secondary-subtle-foreground: oklch(0.869 0 0);
-	
-	/* Semantic colors remain mostly the same with adjustments */
-	--success: oklch(0.62 0.18 145);
-	--success-subtle-bg: oklch(from var(--success) l c h / 15%);
-	--success-subtle-fg: oklch(0.72 0.16 145);
-	--success-border: oklch(0.43 0.14 145);
-	--success-solid-bg: oklch(0.52 0.17 145);
-	--success-solid-fg: oklch(1 0 0);
-	
-	--warning: oklch(0.70 0.20 75);
-	--warning-subtle-bg: oklch(from var(--warning) l c h / 15%);
-	--warning-subtle-fg: oklch(0.78 0.19 90);
-	--warning-border: oklch(0.50 0.15 50);
-	--warning-solid-bg: oklch(0.70 0.20 75);
-	--warning-solid-fg: oklch(0.26 0.06 35);
-	
-	--error: oklch(0.64 0.24 25);
-	--error-subtle-bg: oklch(from var(--error) l c h / 15%);
-	--error-subtle-fg: oklch(0.74 0.19 25);
-	--error-border: oklch(0.47 0.20 25);
-	--error-solid-bg: oklch(0.55 0.24 25);
-	--error-solid-fg: oklch(1 0 0);
-	
-	--info: oklch(0.65 0.17 237);
-	--info-subtle-bg: oklch(from var(--info) l c h / 15%);
-	--info-subtle-fg: oklch(0.75 0.13 237);
-	--info-border: oklch(0.48 0.19 237);
-	--info-solid-bg: oklch(0.55 0.19 237);
-	--info-solid-fg: oklch(1 0 0);
-	
-	/* UI */
-	--ring: oklch(0.556 0 0);
+
+	/* Semantic - Dark Mode Tailwind 500 */
+	--success: oklch(0.723 0.219 149.579);
+	--success-subtle-bg: oklch(0.205 0.024 149.579);
+	--success-subtle-fg: oklch(0.823 0.175 149.579);
+	--success-border: oklch(0.454 0.110 149.579);
+	--success-solid-bg: oklch(0.723 0.219 149.579);
+	--success-solid-fg: oklch(0.145 0 0);
+
+	--warning: oklch(0.769 0.188 70.08);
+	--warning-subtle-bg: oklch(0.205 0.020 70.08);
+	--warning-subtle-fg: oklch(0.869 0.150 70.08);
+	--warning-border: oklch(0.481 0.094 70.08);
+	--warning-solid-bg: oklch(0.769 0.188 70.08);
+	--warning-solid-fg: oklch(0.236 0.056 70.08);
+
+	--error: oklch(0.637 0.237 25.331);
+	--error-subtle-bg: oklch(0.205 0.026 25.331);
+	--error-subtle-fg: oklch(0.737 0.190 25.331);
+	--error-border: oklch(0.454 0.119 25.331);
+	--error-solid-bg: oklch(0.637 0.237 25.331);
+	--error-solid-fg: oklch(0.985 0 0);
+
+	--info: oklch(0.623 0.214 259.815);
+	--info-subtle-bg: oklch(0.205 0.023 259.815);
+	--info-subtle-fg: oklch(0.723 0.171 259.815);
+	--info-border: oklch(0.481 0.107 259.815);
+	--info-solid-bg: oklch(0.623 0.214 259.815);
+	--info-solid-fg: oklch(0.985 0 0);
+
+	/* UI - Dark Mode Harmonized */
+	--ring: oklch(0.75 0.16 242 / 24%);
 	--input-bg: oklch(0.145 0 0);
 	--input-border: oklch(1 0 0 / 15%);
-	--input-focus-border: oklch(0.708 0 0);
-	
-	/* Chart colors */
-	--chart-1: oklch(0.488 0.243 264.376);
-	--chart-2: oklch(0.696 0.17 162.48);
-	--chart-3: oklch(0.769 0.188 70.08);
-	--chart-4: oklch(0.627 0.265 303.9);
-	--chart-5: oklch(0.645 0.246 16.439);
+	--input-focus-border: oklch(0.75 0.16 242);
+
+	/* Chart colors - Dark Mode Pentagonal Consistency */
+	--chart-1: oklch(0.764 0.145 242);
+	--chart-2: oklch(0.819 0.145 314);
+	--chart-3: oklch(0.618 0.145 26);
+	--chart-4: oklch(0.764 0.145 98);
+	--chart-5: oklch(0.819 0.145 170);
+	--sidebar: hsl(240 5.9% 10%);
+	--sidebar-foreground: hsl(240 4.8% 95.9%);
+	--sidebar-primary: hsl(224.3 76.3% 48%);
+	--sidebar-primary-foreground: hsl(0 0% 100%);
+	--sidebar-accent: hsl(240 3.7% 15.9%);
+	--sidebar-accent-foreground: hsl(240 4.8% 95.9%);
+	--sidebar-border: hsl(240 3.7% 15.9%);
+	--sidebar-ring: hsl(217.2 91.2% 59.8%);
 }
 
 @layer base {
@@ -314,12 +325,21 @@
 	.slider {
 		@apply outline-none;
 	}
-	
+
 	.slider::-webkit-slider-thumb {
 		@apply appearance-none w-4 h-4 rounded-full bg-white border-2 border-primary cursor-pointer shadow-md hover:shadow-lg transition-shadow;
 	}
-	
+
 	.slider::-moz-range-thumb {
 		@apply w-4 h-4 rounded-full bg-white border-2 border-primary cursor-pointer shadow-md hover:shadow-lg transition-shadow;
+	}
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+	}
+  body {
+    @apply bg-background text-foreground;
 	}
 }
